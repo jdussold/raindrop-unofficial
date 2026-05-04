@@ -1,0 +1,21 @@
+{
+  "name": "raindrop-unofficial",
+  "displayName": "Raindrop (Unofficial)",
+  "description": "An unofficial port of the Raindrop theme from ray.so",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.118.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Raindrop",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Raindrop-color-theme.json"
+      }
+    ]
+  }
+}
