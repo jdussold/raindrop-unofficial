@@ -2,7 +2,7 @@
 
 An unofficial VSCode port of the [Raindrop theme](https://www.ray.so/themes) from [ray.so](https://www.ray.so) by [Raycast](https://www.raycast.com), published with permission.
 
-![Raindrop theme preview](images/screenshot.png)
+![Raindrop theme preview](https://github.com/jdussold/raindrop-unofficial/raw/main/images/screenshot.png)
 
 ## Install
 

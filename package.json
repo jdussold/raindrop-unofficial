@@ -2,7 +2,7 @@
   "name": "raindrop-unofficial",
   "displayName": "Raindrop (Unofficial)",
   "description": "An unofficial port of the Raindrop theme from ray.so",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "publisher": "jdussold",
   "license": "MIT",
   "icon": "images/icon.png",
